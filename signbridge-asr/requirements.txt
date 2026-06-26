@@ -1,0 +1,6 @@
+fastapi>=0.100.0
+uvicorn[standard]>=0.20.0
+openai-whisper
+python-multipart
+numpy<1.27
+numba<0.60.0

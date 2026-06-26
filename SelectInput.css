@@ -1,0 +1,155 @@
+/* Landing Page Styles */
+.select-input-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  font-family: Arial, sans-serif;
+  color: #fff;
+}
+
+.select-input-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 3rem;
+  max-width: 900px;
+  width: 90%;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.select-input-card h1 {
+  font-size: 3rem;
+  margin: 0 0 0.5rem 0;
+  text-align: center;
+  background: linear-gradient(135deg, #00eaff, #00d4e8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.language-info {
+  text-align: center;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  background: rgba(0, 234, 255, 0.1);
+  border-radius: 10px;
+  display: inline-block;
+}
+
+.input-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.option {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.option:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(0, 234, 255, 0.5);
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0, 234, 255, 0.3);
+}
+
+.option.active {
+  background: rgba(0, 234, 255, 0.2);
+  border-color: #00eaff;
+  box-shadow: 0 0 20px rgba(0, 234, 255, 0.5);
+}
+
+.option .icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.option h3 {
+  font-size: 1.3rem;
+  margin: 0.5rem 0;
+}
+
+.option p {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+}
+
+.back-section {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.back-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  padding: 0.75rem 1.5rem;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(0, 234, 255, 0.5);
+  transform: translateY(-2px);
+}
+
+.selected-info {
+  text-align: center;
+  margin-top: 2rem;
+  padding: 1rem;
+  background: rgba(0, 234, 255, 0.15);
+  border-radius: 10px;
+  color: #00eaff;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .select-input-card {
+    padding: 1.5rem;
+  }
+
+  .select-input-card h1 {
+    font-size: 2rem;
+  }
+
+  .input-options {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .option {
+    padding: 1.5rem 1rem;
+  }
+
+  .option .icon {
+    font-size: 2rem;
+  }
+
+  .option h3 {
+    font-size: 1.1rem;
+  }
+}

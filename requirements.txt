@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+openai-whisper
+torch
+numpy<1.27
+numba<0.60.0
+tensorflow
+opencv-python
